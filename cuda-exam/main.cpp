@@ -5,7 +5,7 @@
 #include <iostream>
 #include <random>
 
-#include "matrix_multiply.hpp"
+#include "cuda_exam.hpp"
 
 void init(float* a, float* b, float* c_cpu, float* c_gpu, float& alpha, int n) {
     std::default_random_engine generator;
@@ -27,7 +27,7 @@ void task_cpu(const float* a, const float* b, float* c, float alpha, int n) {
 }
 
 void main() {
-	const int N_SIZE = 300; // matrix size
+	const int N_SIZE = 100; // matrix size
 	float alpha = -1.0;
 	float* a = new float[N_SIZE * N_SIZE];
 	float* b = new float[N_SIZE * N_SIZE];

@@ -7,10 +7,18 @@ CUDA course tasks
 
 ## CUDA Intro
 
-## CUDA Axpy
+## CUDA Axpy [cuda-axpy]
 
-## CUDA GEMM Shared
+BLAS axpy-like functions
 
-## CUDA Libraries
+## CUDA GEMM Shared [cuda-gemm-shared]
 
-## CUDA Naive matrix multiply
+Optimized blocked matrix-martix multiplication
+
+## CUDA Libraries [cuda-libraries]
+
+- Minimal residual method for linear systems with CUBLAS
+- FFT convolution for 1d complex signals with CUFFT
+- Monte-Carlo integration method with CURAND
+
+## CUDA Exam [cuda-exam]

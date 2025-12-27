@@ -1,6 +1,6 @@
 #include <cuda_runtime_api.h>
 
-#include "matrix_multiply.hpp"
+#include "cuda_exam.hpp"
 
 const unsigned BLOCK_SIZE = 16;
 
